@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wren and the Winter Light — a point-and-click tale</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a0a10;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    display: block;
+    cursor: none;
+    background: #0d2438;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+  }
+  #fallback {
+    color: #f3e6c8;
+    text-align: center;
+    padding: 2em;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<noscript><div id="fallback">Wren and the Winter Light needs JavaScript to play.</div></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
